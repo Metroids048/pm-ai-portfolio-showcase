@@ -165,8 +165,8 @@
 .oa-art::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg,#84997c22 0 1px,transparent 1px 24px), repeating-linear-gradient(#84997c22 0 1px,transparent 1px 24px); mask-image: linear-gradient(100deg,#000,transparent 74%); }
 .oa-sheets { position: absolute; inset: 0; pointer-events: none; }
 .oa-sheets img { position: absolute; display: block; width: 28%; height: auto; box-shadow: 0 3px 5px #39260c12, 0 16px 26px #44381b24; }
-.oa-sheets img:first-child { width: 31%; left: 3.5%; top: 8%; transform: rotate(-9deg); }
-.oa-sheets img:last-child { left: 8%; top: 22%; transform: rotate(6deg); transition: transform .45s; }
+.oa-sheets img:first-child { width: 29%; left: 3.5%; top: 7%; transform: rotate(-9deg); }
+.oa-sheets img:last-child { left: 16%; top: 24%; transform: rotate(6deg); transition: transform .45s; }
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .oa-project:hover .oa-sheets img:last-child { transform: translateY(-3%) rotate(3deg); }
 }

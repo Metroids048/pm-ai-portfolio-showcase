@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OpenAgent 智能体开发 · 孙伟棚</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../projects/case.css"><link rel="stylesheet" href="./openagent.css">
-<meta name="description" content="孙伟棚在 OpenAgent 独立开发的智能体。体验 3D 户型漫游，对照拼豆图纸和公文原件，查看累计上架的 9 款作品。">
+<meta name="description" content="孙伟棚在 OpenAgent 独立开发的智能体。查看 5 款智能体的公开主页，体验户型漫游、全景导览和立体明信片，预览拼豆图纸与像素特效。">
 <link rel="canonical" href="https://metroids048.github.io/pm-ai-portfolio-showcase/projects/openagent.html">
 <script defer src="./openagent.js"></script><script defer src="./case.js"></script></head><body class="project-page"><a href="#main" class="skip-link">跳到主要内容</a><header class="site-header"><div class="nav-shell"><a class="brand" href="../index.html"><span class="brand-mark">SWP<span>.</span></span><span class="brand-name">孙伟棚<small>PORTFOLIO</small></span></a><div class="nav-actions"><a class="button button-small" href="../index.html#projects">项目目录 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></div></header><main id="main" class="page-width">
 <article class="case-view oa-case">
@@ -9,29 +9,106 @@
     <div>
       <p class="byline">独立创作者 <span>2026.08 至今</span></p>
       <h1 tabindex="-1" data-heading>OpenAgent 智能体开发</h1>
-      <p class="case-lead" data-case-role>我独立负责选题、交互设计、开发和上架。每个项目都从用户要拿走的成品出发，再决定哪些步骤交给模型，哪些需要用程序逐项核对。</p>
+      <p class="case-lead" data-case-role>我独立负责选题、交互设计、开发和上架。用户发来一张户型图，就能在网页里走一遍房间。发来一张照片，可以拿到标明色号和用量的拼豆图纸。</p>
       <dl class="totals" data-case-stage>
         <div><dt>独立开发</dt><dd>15 <small>款</small></dd></div>
         <div><dt>累计上架</dt><dd>9 <small>款</small></dd></div>
         <div><dt>应用方向</dt><dd>4 <small>类</small></dd></div>
       </dl>
-      <a class="jump" href="#catalog">查看上架作品与后台截图 ↓</a>
+      <nav class="oa-links" aria-label="本页目录"><a class="jump" href="#profiles">产品主页 ↓</a><a class="jump" href="#works">作品体验 ↓</a><a class="jump" href="#catalog">上架记录 ↓</a></nav>
     </div>
     <figure class="tour">
       <a href="../assets/openagent/walk.html" target="_blank" rel="noopener" aria-label="在新页面体验 3D 户型漫游">
         <img src="../assets/openagent/walk.webp" width="1670" height="1020" alt="Three.js 户型漫游成品，左侧平面图与右侧可进入的三维模型">
         <span>进入 3D 漫游 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></span>
       </a>
-      <figcaption><strong>一张平面图，生成可漫游的 3D 户型</strong>我用 Three.js 搭建室内模型，保留原图对照。点击「从入户开始」，沿途可以核对房门的位置。</figcaption>
+      <button class="plan-link" type="button" data-zoom aria-label="放大户型平面原图"><img hidden src="../assets/openagent/plan.webp" alt="户型漫游对应的原始平面图">查看平面原图 ↗</button>
+      <figcaption><strong>从平面图到 3D 户型</strong>用 Three.js 还原房间和门窗位置。点击「从入户开始」，对照原图走一遍。</figcaption>
     </figure>
   </header>
-  <section id="decisions">
-    <span class="eyebrow">01 / PRODUCT DECISIONS</span>
-    <h2>怎样只改用户指定的部分？</h2>
+  <section id="profiles">
+    <span class="eyebrow">01 / OPENAGENT PROFILES</span>
+    <div class="heading-row"><h2>五款智能体的公开主页</h2><p>合计 <b>2,478</b> 次调用</p></div>
+    <div class="profiles variants">
+      <div class="profile-list"><div class="profile-row">
+            <button type="button" aria-pressed="true" aria-label="预览拼豆图纸设计主页"><span class="avatar" style="--face:url('../assets/openagent/profile-bead.jpg');--offset:-64px" aria-hidden="true"></span><span>拼豆图纸设计<small>911 次调用</small></span></button>
+            <a href="https://www.openagent.org/zh-CN/agents/agent-ab6903af992de89b" class="profile-link" target="_blank" rel="noopener noreferrer" aria-label="访问拼豆图纸设计公开主页">访问 <span aria-hidden="true">↗</span></a>
+          </div>
+<div class="profile-row">
+            <button type="button" aria-pressed="false" aria-label="预览艺术二维码设计主页"><span class="avatar" style="--face:url('../assets/openagent/profile-qr.jpg');--offset:-64px" aria-hidden="true"></span><span>艺术二维码设计<small>508 次调用</small></span></button>
+            <a href="https://www.openagent.org/zh-CN/agents/agent-7d5f2727ec45f0d0" class="profile-link" target="_blank" rel="noopener noreferrer" aria-label="访问艺术二维码设计公开主页">访问 <span aria-hidden="true">↗</span></a>
+          </div>
+<div class="profile-row">
+            <button type="button" aria-pressed="false" aria-label="预览公文写作助手主页"><span class="avatar" style="--face:url('../assets/openagent/profile-writing.jpg');--offset:-69px" aria-hidden="true"></span><span>公文写作助手<small>616 次调用</small></span></button>
+            <a href="https://www.openagent.org/zh-CN/agents/agent-59c1a92de177dacb" class="profile-link" target="_blank" rel="noopener noreferrer" aria-label="访问公文写作助手公开主页">访问 <span aria-hidden="true">↗</span></a>
+          </div>
+<div class="profile-row">
+            <button type="button" aria-pressed="false" aria-label="预览软著申请材料助手主页"><span class="avatar" style="--face:url('../assets/openagent/profile-software.jpg');--offset:-64px" aria-hidden="true"></span><span>软著申请材料助手<small>112 次调用</small></span></button>
+            <a href="https://www.openagent.org/zh-CN/agents/agent-b0bff38afea843c0" class="profile-link" target="_blank" rel="noopener noreferrer" aria-label="访问软著申请材料助手公开主页">访问 <span aria-hidden="true">↗</span></a>
+          </div>
+<div class="profile-row">
+            <button type="button" aria-pressed="false" aria-label="预览场地全景导览主页"><span class="avatar" style="--face:url('../assets/openagent/profile-panorama.jpg');--offset:-69px" aria-hidden="true"></span><span>场地全景导览<small>331 次调用</small></span></button>
+            <a href="https://www.openagent.org/zh-CN/agents/agent-924af57b71a74685" class="profile-link" target="_blank" rel="noopener noreferrer" aria-label="访问场地全景导览公开主页">访问 <span aria-hidden="true">↗</span></a>
+          </div>
+</div>
+      <div class="profile-views" aria-live="polite"><button type="button" class="zoom-trigger profile-shot" data-zoom aria-label="放大拼豆图纸设计的 OpenAgent 主页" data-pane><img loading="lazy" src="../assets/openagent/profile-bead.jpg" alt="拼豆图纸设计的 OpenAgent 主页"><span class="zoom-overlay">查看大图 ↗</span></button>
+<button type="button" class="zoom-trigger profile-shot" data-zoom aria-label="放大艺术二维码设计的 OpenAgent 主页" data-pane hidden><img loading="lazy" src="../assets/openagent/profile-qr.jpg" alt="艺术二维码设计的 OpenAgent 主页"><span class="zoom-overlay">查看大图 ↗</span></button>
+<button type="button" class="zoom-trigger profile-shot" data-zoom aria-label="放大公文写作助手的 OpenAgent 主页" data-pane hidden><img loading="lazy" src="../assets/openagent/profile-writing.jpg" alt="公文写作助手的 OpenAgent 主页"><span class="zoom-overlay">查看大图 ↗</span></button>
+<button type="button" class="zoom-trigger profile-shot" data-zoom aria-label="放大软著申请材料助手的 OpenAgent 主页" data-pane hidden><img loading="lazy" src="../assets/openagent/profile-software.jpg" alt="软著申请材料助手的 OpenAgent 主页"><span class="zoom-overlay">查看大图 ↗</span></button>
+<button type="button" class="zoom-trigger profile-shot" data-zoom aria-label="放大场地全景导览的 OpenAgent 主页" data-pane hidden><img loading="lazy" src="../assets/openagent/profile-panorama.jpg" alt="场地全景导览的 OpenAgent 主页"><span class="zoom-overlay">查看大图 ↗</span></button>
+</div>
+    </div>
+    <p class="caption">点击名称切换预览，点击「访问」打开 OpenAgent 主页。数据取自 2026 年 12 月 14 日的公开页面。</p>
+  </section>
+  <section id="works">
+    <span class="eyebrow">02 / INTERACTIVE DEMOS</span>
+    <h2>互动作品与成品预览</h2>
     <div class="examples">
-      <section>
-        <h3>拼豆图纸　<span>只改圈里的 8 颗豆</span></h3>
-        <p>用户已经拼了一半，想把圈里的红色换成奶油白。我让程序按坐标替换已有的豆子，再重新统计用量。对照原图，圈外 629 格和圈内 1 个空格都没变。</p>
+      <section id="panorama">
+        <div class="subhead"><h3>场地全景导览</h3><a href="https://metroids048.github.io/panorama-tour-examples/" class="jump" target="_blank" rel="noopener noreferrer">全景示例站 <span aria-hidden="true">↗</span></a></div>
+        <p>把沿途拍摄的全景照片连成一条路线。访客可以拖动视角、点箭头前进，也能打开地图找房间。</p>
+        <div class="variants routes">
+          <div class="switcher" role="group" aria-label="全景导览示例"><button type="button" aria-pressed="true">学生会馆</button><button type="button" aria-pressed="false">固定路线</button><button type="button" aria-pressed="false">校园</button></div>
+          <div data-pane>
+          <a class="scene" href="https://metroids048.github.io/panorama-tour-examples/student-hall.html" target="_blank" rel="noopener noreferrer" aria-label="进入爱沙尼亚学生会馆全景导览"><img src="../assets/openagent/pano-map.webp" alt="爱沙尼亚学生会馆导览实景" loading="lazy"><span>进入导览 ↗</span></a>
+          <p class="caption">爱沙尼亚学生会馆 · 13 个拍摄点，按楼层切换房间。</p>
+        </div>
+<div data-pane hidden>
+          <a class="scene" href="https://metroids048.github.io/panorama-tour-examples/agrilab.html" target="_blank" rel="noopener noreferrer" aria-label="进入AgriLab 固定路线全景导览"><img src="../assets/openagent/pano-agrilab.webp" alt="AgriLab 固定路线导览实景" loading="lazy"><span>进入导览 ↗</span></a>
+          <p class="caption">AgriLab 固定路线 · 23 个拍摄点，沿路标走到终点再原路返回。</p>
+        </div>
+<div data-pane hidden>
+          <a class="scene" href="https://metroids048.github.io/panorama-tour-examples/unilasalle.html" target="_blank" rel="noopener noreferrer" aria-label="进入UniLaSalle 校园全景导览"><img src="../assets/openagent/pano-unilasalle.webp" alt="UniLaSalle 校园导览实景" loading="lazy"><span>进入导览 ↗</span></a>
+          <p class="caption">UniLaSalle 校园 · 26 个拍摄点，可从地图选择出发位置。</p>
+        </div>
+
+        </div>
+      </section>
+      <section id="postcard">
+        <h3>立体旅行明信片</h3>
+        <p>选一处地标，写一句寄语，得到一张插画明信片和对应的 3D 小景。可以拖动旋转，也可以切换四季。</p>
+        <div class="variants cities">
+          <div class="switcher" role="group" aria-label="旅行目的地"><button type="button" aria-pressed="true">柏林 · 勃兰登堡门</button><button type="button" aria-pressed="false">广州 · 镇海楼</button></div>
+          <div data-pane>
+          <div class="post-view">
+            <button type="button" class="zoom-trigger print-card" data-zoom aria-label="放大柏林勃兰登堡门插画明信片" ><img loading="lazy" src="../assets/openagent/berlin.webp" alt="柏林勃兰登堡门插画明信片"><span class="zoom-overlay">看原图 ↗</span></button>
+            <a class="scene" href="../assets/openagent/berlin.html" target="_blank" rel="noopener noreferrer" aria-label="转动柏林勃兰登堡门立体明信片"><img src="../assets/openagent/berlin-3d.webp" loading="lazy" alt="勃兰登堡门可旋转的三维场景"><span>转动明信片 ↗</span></a>
+          </div>
+          <p class="caption">柏林 · 勃兰登堡门。切到侧面，看看柱廊之间的通道。</p>
+        </div>
+<div data-pane hidden>
+          <div class="post-view">
+            <button type="button" class="zoom-trigger print-card" data-zoom aria-label="放大广州镇海楼插画明信片" ><img loading="lazy" src="../assets/openagent/guangzhou.webp" alt="广州镇海楼插画明信片"><span class="zoom-overlay">看原图 ↗</span></button>
+            <a class="scene" href="../assets/openagent/guangzhou.html" target="_blank" rel="noopener noreferrer" aria-label="转动广州镇海楼立体明信片"><img src="../assets/openagent/guangzhou-3d.webp" loading="lazy" alt="镇海楼可旋转的三维场景"><span>转动明信片 ↗</span></a>
+          </div>
+          <p class="caption">广州 · 镇海楼。从南面转到西南侧，看看五层屋檐。</p>
+        </div>
+
+        </div>
+      </section>
+      <section id="decisions">
+        <h3>拼豆图纸设计</h3>
+        <p>图案已经拼了一半，只想把圈里的红色改成奶油白。我按坐标替换 8 颗豆，保留空格和圈外 629 格，重新统计用量。</p>
         <div class="variants bead">
 <div class="switcher" role="group" aria-label="拼豆图纸"><button type="button" aria-pressed="false">圈选原图</button><button type="button" aria-pressed="true">改色图纸</button><button type="button" aria-pressed="false">成品预览</button></div><div class="frames"><button class="zoom-trigger " type="button" data-zoom aria-label="放大拼豆图纸圈选原图" hidden>
         <img src="../assets/openagent/bead-input.png" alt="蓝框圈选了 9 格，含 8 颗红豆和 1 个空格" loading="lazy">
@@ -44,25 +121,35 @@
         <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
       </button></div><div class="legend" aria-live="polite"><p hidden>原图共 279 颗、4 色。蓝框内有 8 颗豆和 1 个空格。</p><p>奶油白 MA1 用了 8 颗，总量仍是 279 颗，颜色由 4 种变成 5 种。</p><p hidden>按修改后的坐标生成拼豆效果图，可和色号图逐格核对。</p></div></div>
       </section>
-      <section>
-        <h3>公文改稿　<span>改一个日期，正文和附件同步更新</span></h3>
-        <p>同一个截止时间在正文里出现一次，在附件表格里出现两次。我让助手沿用上一版 Word，同步修改三处时间。连续改期两次后，责任人和格式都没变。</p>
-        <div class="variants notice">
-<div class="switcher" role="group" aria-label="公文报送时间"><button type="button" aria-pressed="false">原稿</button><button type="button" aria-pressed="false">第一次改期</button><button type="button" aria-pressed="true">第二次改期</button></div><div class="frames"><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间原稿" hidden>
-        <img src="../assets/openagent/notice-0.webp" alt="原稿正文和附件表两行均为周四上午十点前" loading="lazy">
-        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
-      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间第一次改期" hidden>
-        <img src="../assets/openagent/notice-1.webp" alt="第一次改期，正文和附件中两处时间均改到周五下午五点前" loading="lazy">
-        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
-      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间第二次改期" >
-        <img src="../assets/openagent/notice-2.webp" alt="第二次改期，正文和附件表两行均为周一上午九点前" loading="lazy">
-        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
-      </button></div><div class="legend" aria-live="polite"><p hidden>原稿要求两个片区在周四上午十点前报送。</p><p hidden>第一次改到周五下午五点前，正文和表格同步更新。</p><p>第二次改到周一上午九点前，无需重新上传文件。</p></div></div>
+      <section id="pixel">
+        <h3>像素特效师</h3>
+        <p>为 2D 游戏制作透明背景的像素动画。绿色和冰蓝两版共用一套运动轨迹，换色后叶片数量和位置保持一致。</p>
+        <div class="fx-panel">
+          <div class="fx-actions">动画预览<button type="button" id="fx-toggle">暂停播放</button></div>
+          <div class="pixel-grid"><button type="button" data-zoom class="pixel" aria-label="放大森林回血的 30 帧 PNG 图集">
+              <span class="sprite" data-frames="30" data-duration="1200" style="--rows:6;--cols:5"><img loading="lazy" src="../assets/openagent/fx-01.png" alt="森林回血序列帧图集"></span>
+              <span>森林回血 <small>30 帧 ↗</small></span>
+            </button>
+<button type="button" data-zoom class="pixel" aria-label="放大蓝紫传送门的 12 帧 PNG 图集">
+              <span class="sprite" data-frames="12" data-duration="1250" style="--rows:3;--cols:5"><img loading="lazy" src="../assets/openagent/fx-03.png" alt="蓝紫传送门序列帧图集"></span>
+              <span>蓝紫传送门 <small>12 帧 ↗</small></span>
+            </button>
+<button type="button" data-zoom class="pixel" aria-label="放大升级星芒的 24 帧 PNG 图集">
+              <span class="sprite" data-frames="24" data-duration="1200" style="--rows:5;--cols:5"><img loading="lazy" src="../assets/openagent/fx-02.png" alt="升级星芒序列帧图集"></span>
+              <span>升级星芒 <small>24 帧 ↗</small></span>
+            </button>
+<button type="button" data-zoom class="pixel" aria-label="放大冰蓝回血的 30 帧 PNG 图集">
+              <span class="sprite" data-frames="30" data-duration="1200" style="--rows:6;--cols:5"><img loading="lazy" src="../assets/openagent/fx-13.png" alt="冰蓝回血序列帧图集"></span>
+              <span>冰蓝回血 <small>30 帧 ↗</small></span>
+            </button>
+</div>
+          <p class="caption">点击特效查看 PNG 图集。单次播放的特效在此循环展示。</p>
+        </div>
       </section>
     </div>
   </section>
   <section id="catalog">
-    <span class="eyebrow">02 / AGENT DIRECTORY</span>
+    <span class="eyebrow">03 / AGENT DIRECTORY</span>
     <h2>累计上架的 9 款智能体</h2>
     <dl class="catalog">
       <div><dt>办公自动化</dt><dd>公文写作助手、软著申请材料助手</dd><dd>起草或修改公文，按项目源码整理软著申请信息、操作手册和源码材料。</dd></div>
