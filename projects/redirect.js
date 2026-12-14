@@ -1,4 +1,5 @@
 const projects = {
+  "openagent": "openagent",
   "ai-bidding": "ai-bidding-platform",
   "agent-platform": "agent-platform",
   "writing": "ai-writing-platform",

@@ -40,7 +40,7 @@
     let frame = 0;
     let finishTimer = 0;
     const began = performance.now();
-    const duration = 3000;
+    const duration = 850;
     const assets = ['figma.svg', 'python.svg', 'workflow.svg'];
     assets.forEach(name => {
       const image = new Image();
@@ -71,7 +71,7 @@
         if (hadFocus) $('#hero-title').focus({ preventScroll: true });
         renderer?.redraw();
         ambientRenderer?.redraw();
-      }, reducedMotion.matches ? 20 : 850);
+      }, reducedMotion.matches ? 20 : 420);
     }
     endEntry = () => finish(true);
     function tick(now) {
@@ -79,13 +79,13 @@
       const visualProgress = Math.min(1, (now - began) / duration);
       // The resource share tracks real local assets; the final share tracks the entrance sequence.
       const target = 55 * ready / assets.length + (fontsReady ? 10 : 0) + 15 + 20 * visualProgress;
-      displayed = Math.min(target, displayed + (target - displayed) * 0.08 + 0.1);
+      displayed = Math.min(target, displayed + (target - displayed) * 0.2 + 0.4);
       const number = displayed > 99.4 && target >= 100 ? 100 : Math.min(99, Math.floor(displayed));
       percentage.textContent = String(number).padStart(2, '0');
       progress.setAttribute('aria-valuenow', String(number));
       $('span', progress).style.width = displayed + '%';
       status.textContent = number < 35 ? '加载页面' : number < 75 ? '准备内容' : number < 100 ? '即将就绪' : '加载完成';
-      if (number === 100) finishTimer = setTimeout(() => finish(), 180);
+      if (number === 100) finishTimer = setTimeout(() => finish(), 60);
       else frame = requestAnimationFrame(tick);
     }
     progress.setAttribute('aria-valuenow', '0');
@@ -157,6 +157,24 @@
       revealObserver.observe(element);
     });
   }
+
+  const filters = $('.work-filters');
+  const cards = $$('#projects .work-card');
+  const kinds = $$('button', filters);
+  const matchesKind = (card, kind) => kind === 'all' || card.dataset.kind === kind;
+  kinds.forEach(button => {
+    const kind = button.dataset.kind;
+    $('span', button).textContent = cards.filter(card => matchesKind(card, kind)).length;
+    button.addEventListener('click', () => {
+      kinds.forEach(item => {
+        item.setAttribute('aria-pressed', String(item === button));
+        item.classList.toggle('selected', item === button);
+      });
+      cards.forEach(card => { card.hidden = !matchesKind(card, kind); });
+      scheduleScroll();
+    });
+  });
+  filters.hidden = false;
 
   const skillTabs = $$('.skill-tab');
   function selectSkill(tab, focus = false) {

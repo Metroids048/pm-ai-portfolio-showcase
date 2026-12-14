@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OpenAgent 智能体开发 · 孙伟棚</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../projects/case.css"><link rel="stylesheet" href="./openagent.css">
+<meta name="description" content="孙伟棚在 OpenAgent 独立开发的智能体。体验 3D 户型漫游，对照拼豆图纸和公文原件，查看累计上架的 9 款作品。">
+<link rel="canonical" href="https://metroids048.github.io/pm-ai-portfolio-showcase/projects/openagent.html">
+<script defer src="./openagent.js"></script><script defer src="./case.js"></script></head><body class="project-page"><a href="#main" class="skip-link">跳到主要内容</a><header class="site-header"><div class="nav-shell"><a class="brand" href="../index.html"><span class="brand-mark">SWP<span>.</span></span><span class="brand-name">孙伟棚<small>PORTFOLIO</small></span></a><div class="nav-actions"><a class="button button-small" href="../index.html#projects">项目目录 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></div></header><main id="main" class="page-width">
+<article class="case-view oa-case">
+  <a class="breadcrumb" href="../index.html#projects">← 返回项目目录</a>
+  <header class="oa-intro">
+    <div>
+      <p class="byline">独立创作者 <span>2026.08 至今</span></p>
+      <h1 tabindex="-1" data-heading>OpenAgent 智能体开发</h1>
+      <p class="case-lead" data-case-role>我独立负责选题、交互设计、开发和上架。每个项目都从用户要拿走的成品出发，再决定哪些步骤交给模型，哪些需要用程序逐项核对。</p>
+      <dl class="totals" data-case-stage>
+        <div><dt>独立开发</dt><dd>15 <small>款</small></dd></div>
+        <div><dt>累计上架</dt><dd>9 <small>款</small></dd></div>
+        <div><dt>应用方向</dt><dd>4 <small>类</small></dd></div>
+      </dl>
+      <a class="jump" href="#catalog">查看上架作品与后台截图 ↓</a>
+    </div>
+    <figure class="tour">
+      <a href="../assets/openagent/walk.html" target="_blank" rel="noopener" aria-label="在新页面体验 3D 户型漫游">
+        <img src="../assets/openagent/walk.webp" width="1670" height="1020" alt="Three.js 户型漫游成品，左侧平面图与右侧可进入的三维模型">
+        <span>进入 3D 漫游 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></span>
+      </a>
+      <figcaption><strong>一张平面图，生成可漫游的 3D 户型</strong>我用 Three.js 搭建室内模型，保留原图对照。点击「从入户开始」，沿途可以核对房门的位置。</figcaption>
+    </figure>
+  </header>
+  <section id="decisions">
+    <span class="eyebrow">01 / PRODUCT DECISIONS</span>
+    <h2>怎样只改用户指定的部分？</h2>
+    <div class="examples">
+      <section>
+        <h3>拼豆图纸　<span>只改圈里的 8 颗豆</span></h3>
+        <p>用户已经拼了一半，想把圈里的红色换成奶油白。我让程序按坐标替换已有的豆子，再重新统计用量。对照原图，圈外 629 格和圈内 1 个空格都没变。</p>
+        <div class="variants bead">
+<div class="switcher" role="group" aria-label="拼豆图纸"><button type="button" aria-pressed="false">圈选原图</button><button type="button" aria-pressed="true">改色图纸</button><button type="button" aria-pressed="false">成品预览</button></div><div class="frames"><button class="zoom-trigger " type="button" data-zoom aria-label="放大拼豆图纸圈选原图" hidden>
+        <img src="../assets/openagent/bead-input.png" alt="蓝框圈选了 9 格，含 8 颗红豆和 1 个空格" loading="lazy">
+        <span class="crop crop-0" aria-hidden="true"><span></span>圈选区域放大</span><span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大拼豆图纸改色图纸" >
+        <img src="../assets/openagent/bead-chart.png" alt="圈内 8 颗红豆改为奶油白 MA1，标有行列坐标和各色用量" loading="lazy">
+        <span class="crop crop-1" aria-hidden="true"><span></span>圈选区域放大</span><span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大拼豆图纸成品预览" hidden>
+        <img src="../assets/openagent/bead-result.png" alt="改色后的草莓拼豆效果预览，左侧为奶油白色" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button></div><div class="legend" aria-live="polite"><p hidden>原图共 279 颗、4 色。蓝框内有 8 颗豆和 1 个空格。</p><p>奶油白 MA1 用了 8 颗，总量仍是 279 颗，颜色由 4 种变成 5 种。</p><p hidden>按修改后的坐标生成拼豆效果图，可和色号图逐格核对。</p></div></div>
+      </section>
+      <section>
+        <h3>公文改稿　<span>改一个日期，正文和附件同步更新</span></h3>
+        <p>同一个截止时间在正文里出现一次，在附件表格里出现两次。我让助手沿用上一版 Word，同步修改三处时间。连续改期两次后，责任人和格式都没变。</p>
+        <div class="variants notice">
+<div class="switcher" role="group" aria-label="公文报送时间"><button type="button" aria-pressed="false">原稿</button><button type="button" aria-pressed="false">第一次改期</button><button type="button" aria-pressed="true">第二次改期</button></div><div class="frames"><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间原稿" hidden>
+        <img src="../assets/openagent/notice-0.webp" alt="原稿正文和附件表两行均为周四上午十点前" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间第一次改期" hidden>
+        <img src="../assets/openagent/notice-1.webp" alt="第一次改期，正文和附件中两处时间均改到周五下午五点前" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><button class="zoom-trigger " type="button" data-zoom aria-label="放大公文报送时间第二次改期" >
+        <img src="../assets/openagent/notice-2.webp" alt="第二次改期，正文和附件表两行均为周一上午九点前" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button></div><div class="legend" aria-live="polite"><p hidden>原稿要求两个片区在周四上午十点前报送。</p><p hidden>第一次改到周五下午五点前，正文和表格同步更新。</p><p>第二次改到周一上午九点前，无需重新上传文件。</p></div></div>
+      </section>
+    </div>
+  </section>
+  <section id="catalog">
+    <span class="eyebrow">02 / AGENT DIRECTORY</span>
+    <h2>累计上架的 9 款智能体</h2>
+    <dl class="catalog">
+      <div><dt>办公自动化</dt><dd>公文写作助手、软著申请材料助手</dd><dd>起草或修改公文，按项目源码整理软著申请信息、操作手册和源码材料。</dd></div>
+      <div><dt>视觉设计</dt><dd>拼豆图纸设计、艺术二维码设计、像素特效师</dd><dd>按色卡生成拼豆图纸，将图案融入二维码，导出可用于 Godot 的动画图集。</dd></div>
+      <div><dt>三维交互</dt><dd>3D 户型漫游、场地全景导览、立体旅行明信片</dd><dd>用 Three.js 还原户型，用 WebGL 串联全景照片，也能把旅行地标做成可旋转的立体小景。</dd></div>
+      <div><dt>视频制作</dt><dd>网页操作教程录制</dd><dd>用 Playwright 执行网页操作，用 FFmpeg 分段录屏。</dd></div>
+    </dl>
+    <h3>OpenAgent 创作者后台</h3>
+    <p class="scope">2026 年 12 月截图。后台共 16 条记录，其中 1 条为接入测试。累计上架包含后来下线的作品，草稿不计入上架数。</p>
+    <div class="screens"><figure><button class="zoom-trigger " type="button" data-zoom aria-label="放大拼豆、艺术二维码与公文" >
+        <img src="../assets/openagent/console-1.webp" alt="开发者后台显示 16 条记录，以及拼豆图纸设计、艺术二维码设计和公文写作助手的上线状态" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><figcaption>拼豆、艺术二维码与公文</figcaption></figure>
+<figure><button class="zoom-trigger " type="button" data-zoom aria-label="放大软著、全景、户型与明信片" >
+        <img src="../assets/openagent/console-2.webp" alt="软著申请材料助手、场地全景导览显示已上线，3D 户型漫游和立体旅行明信片显示离线" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><figcaption>软著、全景、户型与明信片</figcaption></figure>
+<figure><button class="zoom-trigger " type="button" data-zoom aria-label="放大像素特效、教程录制与开发草稿" >
+        <img src="../assets/openagent/console-3.webp" alt="像素特效师和网页操作教程录制显示离线，博主分析报告和简历作品集建站显示草稿" loading="lazy">
+        <span class="zoom-overlay" aria-hidden="true">放大 ↗</span>
+      </button><figcaption>像素特效、教程录制与开发草稿</figcaption></figure>
+</div>
+  </section>
+  <nav class="case-pagination" aria-label="切换案例">
+    <a class="case-index-link" href="../index.html#projects">返回项目目录</a>
+    <a href="./ai-bidding-platform.html"><small>下一案例</small> AI 智能标讯管理系统 →</a>
+  </nav>
+</article></main><footer class="site-footer page-width"><a class="footer-brand" href="../index.html"><span>孙伟棚 · 作品集</span></a><span class="footer-signature mono">WEIPENG SUN / 2026</span></footer><dialog id="zoom" class="modal" aria-label="查看大图"><div class="modal-header"><h2>作品预览</h2><button class="square-button modal-close" data-close type="button" aria-label="关闭画面"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></div><div class="image-area" tabindex="0" aria-label="大图，可滚动查看"><img alt="" tabindex="0" role="button" aria-label="切换实际大小" aria-pressed="false"></div></dialog><svg class="svg-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4Z"/></symbol>
+  </defs></svg></body></html>
